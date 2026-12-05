@@ -77,7 +77,7 @@ author_profile: false
   </div>
 
   <div class="ab-links">
-    <a class="ab-btn" href="{{ site.baseurl }}/assets/Zinabu_Getahun_Sisay_CV.pdf">View my CV</a>
+    <a class="ab-btn" href="{{ site.baseurl }}/assets/Zinabu_Getahun_Sisay_CV_Europass_Final.pdf">View my CV</a>
     <a class="ab-btn alt" href="{{ site.baseurl }}/certificates/">See my certificates</a>
   </div>
 
